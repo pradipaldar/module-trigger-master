@@ -1,0 +1,62 @@
+# ==============================
+# Java / Maven
+# ==============================
+
+**/target/
+**/*.class
+
+# ==============================
+# Eclipse
+# ==============================
+
+**/.settings/
+**/.classpath
+**/.project
+
+# ==============================
+# IntelliJ IDEA
+# ==============================
+
+**/.idea/
+**/*.iml
+
+# ==============================
+# Node / React / Vite
+# ==============================
+
+**/node_modules/
+**/dist/
+
+# ==============================
+# Logs
+# ==============================
+
+**/*.log
+
+# ==============================
+# Environment / Secrets
+# ==============================
+
+.env
+.env.*
+!.env.example
+
+# ==============================
+# OS files
+# ==============================
+
+.DS_Store
+Thumbs.db
+
+**/target/
+**/.settings/
+**/.classpath
+**/.project
+**/node_modules/
+**/dist/
+
+.metadata/
+
+
+# Local application configuration
+Backend/ModuleTriggerMaster/src/main/java/application.properties
